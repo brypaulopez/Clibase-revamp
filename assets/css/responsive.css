@@ -1,0 +1,222 @@
+/* ============================================
+   RESPONSIVE STYLES
+   ============================================ */
+
+/* Tablet Styles (768px and below) */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 15px;
+  }
+
+  /* Header */
+  .header-inner {
+    flex-wrap: wrap;
+  }
+
+  .mobile-menu-toggle {
+    display: block;
+  }
+
+  .main-nav {
+    width: 100%;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+
+  .main-nav.active {
+    max-height: 300px;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    gap: 0;
+    padding: 20px 0;
+  }
+
+  .nav-item {
+    text-align: center;
+  }
+
+  .nav-link {
+    display: block;
+    padding: 12px;
+  }
+
+  /* Hero Section */
+  .hero {
+    padding: 60px 0;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .hero-content {
+    text-align: center;
+    order: 2;
+  }
+
+  .hero-image {
+    order: 1;
+    max-width: 80%;
+    margin: 0 auto;
+  }
+
+  .hero-title {
+    font-size: 36px;
+  }
+
+  .hero-description {
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-stats {
+    justify-content: center;
+  }
+
+  .stat {
+    text-align: center;
+  }
+
+  /* Sections */
+  .features,
+  .company-story,
+  .faqs-section,
+  .team {
+    padding: 50px 0;
+  }
+
+  .section-title,
+  .page-header h1,
+  .company-story h2,
+  .team h2 {
+    font-size: 28px;
+  }
+
+  /* About Page */
+  .story-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .story-image {
+    order: -1;
+  }
+
+  /* Team Grid */
+  .team-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  /* FAQ */
+  .faq-question h3 {
+    font-size: 16px;
+    padding-right: 15px;
+  }
+
+  .contact-support {
+    padding: 30px 20px;
+  }
+
+  /* CTA */
+  .cta {
+    padding: 50px 0;
+  }
+
+  .cta h2 {
+    font-size: 28px;
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .hero-buttons .btn {
+    display: block;
+    margin: 10px auto;
+    width: 80%;
+  }
+}
+
+/* Mobile Styles (480px and below) */
+@media (max-width: 480px) {
+  .hero {
+    padding: 40px 0;
+  }
+
+  .hero-title {
+    font-size: 28px;
+  }
+
+  .hero-description {
+    font-size: 16px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-buttons .btn {
+    text-align: center;
+    width: 100%;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .hero-image {
+    max-width: 100%;
+  }
+
+  .stat-number {
+    font-size: 24px;
+  }
+
+  .section-title,
+  .page-header h1 {
+    font-size: 24px;
+  }
+
+  .feature-card {
+    padding: 30px 20px;
+  }
+
+  .faq-question {
+    padding: 12px 15px;
+  }
+
+  .faq-questions {
+    padding: 12px 15px;
+  }
+
+  .faq-answer {
+    padding: 15px;
+  }
+}
+
+/* Large Desktop Styles */
+@media (min-width: 1200px) {
+  .hero-title {
+    font-size: 56px;
+  }
+
+  .hero-description {
+    font-size: 20px;
+  }
+}

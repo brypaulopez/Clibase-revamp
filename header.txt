@@ -1,0 +1,80 @@
+<!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <div class="header-inner">
+                <!-- Logo -->
+                <div class="logo">
+                    <a href="<?php echo site_url(); ?>" style="text-decoration: none;">
+                        <img id="site-logo" 
+                            data-logo-gradient="<?php echo asset_url('img/logo.png'); ?>"
+                            data-logo-white="<?php echo asset_url('img/logo2.png'); ?>"
+                            src="<?php echo asset_url('img/logo.png'); ?>" 
+                            alt="<?php echo $site_name; ?>" 
+                            width="150" 
+                            height="50">
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-toggle" aria-label="Menu" aria-expanded="false">
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                </button>
+                
+                <!-- Navigation -->
+                <nav class="main-nav" aria-label="Main navigation">
+                    <ul class="nav-menu">
+                        <!-- <li class="nav-item">
+                            <a href="<?php echo site_url('index.php'); ?>" 
+                               class="nav-link <?php echo $current_page == 'index.php' ? 'active' : ''; ?>">
+                                Home
+                            </a>
+                        </li> -->
+                        <li class="nav-item">
+                            <a href="<?php echo site_url('pages/solutions.php'); ?>" 
+                               class="nav-link <?php echo $current_page == 'solutions.php' ? 'active' : ''; ?>">
+                                Solutions
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="<?php echo site_url('pages/industries.php'); ?>" 
+                               class="nav-link <?php echo $current_page == 'industries.php' ? 'active' : ''; ?>">
+                                Industries
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="<?php echo site_url('pages/hardware.php'); ?>" 
+                               class="nav-link <?php echo $current_page == 'hardware.php' ? 'active' : ''; ?>">
+                                Hardware
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="<?php echo site_url('pages/clients.php'); ?>" 
+                               class="nav-link <?php echo $current_page == 'clients.php' ? 'active' : ''; ?>">
+                                Clients
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="<?php echo site_url('pages/about.php'); ?>" 
+                               class="nav-link <?php echo $current_page == 'about.php' ? 'active' : ''; ?>">
+                                About
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="<?php echo site_url('pages/contact.php'); ?>" 
+                               class="nav-link <?php echo $current_page == 'contact.php' ? 'active' : ''; ?>">
+                                Contact Us
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="<?php echo site_url('pages/faqs.php'); ?>" 
+                               class="nav-link <?php echo $current_page == 'faqs.php' ? 'active' : ''; ?>">
+                                FAQs
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
